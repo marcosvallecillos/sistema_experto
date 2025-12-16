@@ -1,0 +1,1 @@
+{"trace": [["¿En qué área necesitas apoyo?", "diagnóstico", "ok"], ["¿Presentas fiebre o cansancio intenso?", "no", "ok"], ["¿Qué síntoma adicional notas?", "cabeza", "ok"], ["¿Tienes dolor de cabeza?", "sí", "ok"], ["conclusión", "Podría tratarse de un malestar general. Prioriza descanso, hidratación y visita médica si persiste.", "hoja"]]}

@@ -1,0 +1,153 @@
+{
+  "id": "root",
+  "pregunta": "¿En qué área necesitas apoyo?",
+  "keywords": [
+    "diagnóstico",
+    "salud",
+    "síntomas",
+    "riesgos",
+    "impacto",
+    "fallos",
+    "tecnología",
+    "soluciones"
+  ],
+  "opciones": {
+    "diagnóstico": {
+      "id": "diag_0",
+      "pregunta": "¿Presentas fiebre o cansancio intenso?",
+      "keywords": [
+        "fiebre",
+        "temperatura",
+        "cansancio",
+        "salud",
+        "gripe",
+        "malestar"
+      ],
+      "opciones": {
+        "sí": {
+          "id": "diag_1",
+          "pregunta": "¿Tienes dolor muscular o congestión nasal?",
+          "keywords": [
+            "dolor",
+            "muscular",
+            "congestión",
+            "nariz"
+          ],
+          "opciones": {
+            "dolor": "Posible cuadro gripal. Descansa, hidrátate y visita a un profesional si empeoras.",
+            "congestión": "Sugiere resfriado común; controla síntomas y consulta si persisten más de 5 días.",
+            "otros": "Síntomas mixtos; seguimiento médico recomendado para diagnóstico certero."
+          }
+        },
+        "no": {
+          "id": "diag_router_no",
+          "pregunta": "¿Qué síntoma adicional notas?",
+          "keywords": [
+            "ojos",
+            "cabeza",
+            "estómago",
+            "picor",
+            "dolor",
+            "estornudos"
+          ],
+          "opciones": {
+            "ojos": {
+              "id": "diag_2",
+              "pregunta": "¿Estornudas o tienes picor de ojos?",
+              "keywords": [
+                "alergia",
+                "estornudos",
+                "picor",
+                "ojos"
+              ],
+              "opciones": {
+                "sí": "Podría tratarse de alergia estacional. Considera antihistamínicos y consulta médica.",
+                "no": "Sintomatología leve sin indicador claro; vigila cambios y busca asistencia si aparecen nuevos signos."
+              }
+            },
+            "cabeza": {
+              "id": "diag_3",
+              "pregunta": "¿Tienes dolor de cabeza?",
+              "keywords": [
+                "dolor",
+                "cabeza",
+                "cefalea"
+              ],
+              "opciones": {
+                "sí": "Podría tratarse de un malestar general. Prioriza descanso, hidratación y visita médica si persiste.",
+                "no": "Sintomatología leve sin indicador claro; vigila cambios y busca asistencia si aparecen nuevos signos."
+              }
+            },
+            "estómago": {
+              "id": "diag_4",
+              "pregunta": "¿Tienes dolor de estómago?",
+              "keywords": [
+                "dolor",
+                "estómago",
+                "digestivo"
+              ],
+              "opciones": {
+                "sí": "Podría tratarse de un malestar digestivo leve. Cuida la alimentación y acude a un profesional si aumenta el dolor.",
+                "no": "Sintomatología leve sin indicador claro; vigila cambios y busca asistencia si aparecen nuevos signos."
+              }
+            },
+            "ninguno": "Sintomatología leve sin indicador claro; vigila cambios y busca asistencia si aparecen nuevos signos."
+          }
+        }
+      }
+    },
+    "riesgos": {
+      "id": "risk_0",
+      "pregunta": "¿Cuál sería el impacto de una falla?",
+      "keywords": [
+        "riesgo",
+        "impacto",
+        "fallo",
+        "crítico"
+      ],
+      "opciones": {
+        "alto": {
+          "id": "risk_1",
+          "pregunta": "¿La probabilidad de ocurrencia es alta?",
+          "keywords": [
+            "probabilidad",
+            "frecuencia"
+          ],
+          "opciones": {
+            "sí": "Riesgo crítico: implementa mitigaciones inmediatas y planes de contingencia.",
+            "no": "Impacto alto pero poco probable: monitoriza indicadores y prepara respuesta rápida."
+          }
+        },
+        "medio": "Riesgo moderado: aplica controles preventivos y revisiones periódicas.",
+        "bajo": "Riesgo asumible: documenta, haz seguimiento básico y revisa esporádicamente."
+      }
+    },
+    "tecnología": {
+      "id": "tech_0",
+      "pregunta": "¿Qué priorizas?",
+      "keywords": [
+        "tecnología",
+        "solución",
+        "arquitectura",
+        "sistema"
+      ],
+      "opciones": {
+        "rendimiento": {
+          "id": "tech_perf",
+          "pregunta": "¿Requieres respuesta en tiempo real?",
+          "keywords": [
+            "tiempo",
+            "real",
+            "latencia"
+          ],
+          "opciones": {
+            "sí": "Opta por caches en memoria, colas ligeras y microservicios especializados.",
+            "no": "Un backend optimizado con balanceo y caché HTTP suele ser suficiente."
+          }
+        },
+        "escalabilidad": "Usa arquitecturas distribuidas (microservicios, contenedores, autoescalado).",
+        "flexibilidad": "Elige soluciones modulares o low-code para iterar rápido y personalizar."
+      }
+    }
+  }
+}
