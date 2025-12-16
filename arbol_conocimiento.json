@@ -1,0 +1,142 @@
+{
+    "id": "root",
+    "pregunta": "¿En qué área necesitas ayuda?",
+    "keywords": [
+        "diagnóstico",
+        "salud",
+        "síntomas",
+        "riesgos",
+        "tecnología",
+        "problema"
+    ],
+    "opciones": {
+        "diagnóstico": {
+            "id": "diag_1",
+            "pregunta": "¿Tienes algún síntoma específico?",
+            "keywords": [
+                "síntoma",
+                "dolor",
+                "fiebre",
+                "malestar"
+            ],
+            "peso": 0.85,
+            "aciertos": 0,
+            "intentos": 1,
+            "opciones": {
+                "fiebre": {
+                    "id": "diag_fiebre",
+                    "pregunta": "¿La fiebre es alta (>38°C) o moderada?",
+                    "keywords": [
+                        "temperatura",
+                        "alta",
+                        "moderada"
+                    ],
+                    "peso": 0.85,
+                    "aciertos": 0,
+                    "intentos": 1,
+                    "opciones": {
+                        "alta": {
+                            "id": "concl_fiebre_alta",
+                            "conclusion": "Fiebre alta podría indicar infección. Se recomienda consulta médica y antipiréticos.",
+                            "peso": 0.85,
+                            "aciertos": 0,
+                            "intentos": 1
+                        },
+                        "moderada": {
+                            "id": "concl_fiebre_moderada",
+                            "conclusion": "Fiebre moderada. Descansa, hidrátate y monitorea la temperatura.",
+                            "peso": 1.0,
+                            "aciertos": 0,
+                            "intentos": 0
+                        }
+                    }
+                },
+                "dolor cabeza": {
+                    "id": "diag_dolor_cabeza",
+                    "pregunta": "¿El dolor es pulsante o constante?",
+                    "keywords": [
+                        "cefalea",
+                        "migraña",
+                        "tensión"
+                    ],
+                    "peso": 1.0,
+                    "aciertos": 0,
+                    "intentos": 0,
+                    "opciones": {
+                        "pulsante": {
+                            "id": "concl_migraña",
+                            "conclusion": "Posible migraña. Evita luces fuertes y sonidos altos. Considera analgésicos.",
+                            "peso": 1.0,
+                            "aciertos": 0,
+                            "intentos": 0
+                        },
+                        "constante": {
+                            "id": "concl_tension",
+                            "conclusion": "Dolor por tensión. Relajación y estiramientos pueden ayudar.",
+                            "peso": 1.0,
+                            "aciertos": 0,
+                            "intentos": 0
+                        }
+                    }
+                }
+            }
+        },
+        "tecnología": {
+            "id": "tech_1",
+            "pregunta": "¿Qué tipo de problema tecnológico tienes?",
+            "keywords": [
+                "software",
+                "hardware",
+                "red",
+                "rendimiento"
+            ],
+            "peso": 1.1,
+            "aciertos": 1,
+            "intentos": 1,
+            "opciones": {
+                "software": {
+                    "id": "tech_software",
+                    "conclusion": "Problema de software. Reinstala la aplicación o actualiza los controladores.",
+                    "peso": 1.1,
+                    "aciertos": 1,
+                    "intentos": 1
+                },
+                "hardware": {
+                    "id": "tech_hardware",
+                    "conclusion": "Posible falla de hardware. Verifica conexiones y considera diagnóstico profesional.",
+                    "peso": 1.0,
+                    "aciertos": 0,
+                    "intentos": 0
+                }
+            }
+        },
+        "riesgos": {
+            "id": "risk_1",
+            "pregunta": "¿El riesgo es inminente o potencial?",
+            "keywords": [
+                "inmediato",
+                "futuro",
+                "probabilidad"
+            ],
+            "peso": 1.0,
+            "aciertos": 0,
+            "intentos": 0,
+            "opciones": {
+                "inminente": {
+                    "id": "concl_riesgo_inminente",
+                    "conclusion": "Riesgo inminente. Toma medidas preventivas inmediatas y notifica a las autoridades si es necesario.",
+                    "peso": 1.0,
+                    "aciertos": 0,
+                    "intentos": 0
+                },
+                "potencial": {
+                    "id": "concl_riesgo_potencial",
+                    "conclusion": "Riesgo potencial. Desarrolla un plan de mitigación y monitorea indicadores.",
+                    "peso": 1.0,
+                    "aciertos": 0,
+                    "intentos": 0
+                }
+            }
+        }
+    }
+}

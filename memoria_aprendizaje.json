@@ -1,0 +1,39 @@
+{
+    "rutas_acertadas": {
+        "tecnología->software": 1
+    },
+    "rutas_fallidas": {
+        "diagnóstico->fiebre->alta": 1
+    },
+    "correcciones_usuario": {
+        "diagnóstico->fiebre->alta": "nada"
+    },
+    "conteo_aciertos": 1,
+    "conteo_fallos": 1,
+    "historial": [
+        {
+            "fecha": "2025-12-16T17:28:27.550519",
+            "ruta": [
+                "diagnóstico",
+                "fiebre",
+                "alta"
+            ],
+            "acertada": false,
+            "correccion": "nada"
+        },
+        {
+            "fecha": "2025-12-16T17:29:01.510436",
+            "ruta": [
+                "tecnología",
+                "software"
+            ],
+            "acertada": true,
+            "correccion": null
+        }
+    ],
+    "estadisticas": {
+        "total_consultas": 2,
+        "porcentaje_acierto": 50.0,
+        "ultima_actualizacion": "2025-12-16T17:29:01.510476"
+    }
+}
